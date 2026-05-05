@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Semangat Untuk Kamu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Rubik+Glitch&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <audio id="bgMusic" src="lagu.m4a" loop></audio>
+
+  <main class="app">
+    <section class="hero" id="hero">
+      <div class="stars"></div>
+
+      <div class="hero-card">
+        <p class="badge">mission unlocked</p>
+
+        <h1>Yo, <span id="namaCowok">For u</span>!</h1>
+
+        <button class="primary-btn" id="startBtn">
+          Start Journey ⚡
+        </button>
+
+        <p class="music-note">
+          Klik tombol ini supaya musiknya ikut nyala.
+        </p>
+      </div>
+    </section>
+
+    <section class="game hidden" id="game">
+      <div class="topbar">
+        <div class="counter">
+          Energy: <span id="score">0</span>/12
+        </div>
+
+        <button class="small-btn" id="musicBtn">
+          Pause Music
+        </button>
+      </div>
+
+      <h2>Tap energi yang muncul!</h2>
+
+      <p class="hint">
+        Kumpulin 12 energi buat buka pesan.
+      </p>
+
+      <div class="arena" id="arena"></div>
+    </section>
+
+    <section class="result hidden" id="result">
+      <div class="loading-box" id="loadingBox">
+        <div class="loading-bar">
+          <span></span>
+        </div>
+
+        <p>Loading support message...</p>
+      </div>
+
+      <div class="content-card hidden" id="contentCard">
+        <div class="photo-frame">
+          <img src="foto.jpg" alt="Foto" />
+          <p>keep going, hero</p>
+        </div>
+
+        <div class="menu-card">
+          <p class="notif">new message for you</p>
+
+          <button class="letter-btn" data-modal="letter1">
+            Buka
+          </button>
+
+          <button
+            class="letter-btn alt locked"
+            id="secondLetterBtn"
+            data-modal="letter2"
+            disabled
+          >
+            Satu Lagi...
+          </button>
+
+          <p class="unlock-note" id="unlockNote">
+            Surat kedua kebuka setelah surat pertama dibaca.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="letter1">
+    <div class="modal-box letter-paper">
+      <button class="close" type="button">×</button>
+
+      <div class="stamp">⚡</div>
+
+      <h3>wiw wiw</h3>
+
+      <div class="letter-content smooth-scroll">
+  <p>Hei, kamu.</p>
+
+  <p>
+    Aku cuma mau bilang, kamu sudah sampai sejauh ini, dan itu bukan hal kecil.
+    Maybe you often feel tired, overwhelmed, or confused about where to start.
+    Tapi lihat, kamu masih tetap jalan. Kamu masih tetap berusaha.
+    That is already something to be proud of.
+  </p>
+
+  <p>
+    Hari kemarin mungkin bukan hari yang kamu mau. Bahkan mungkin rasanya tidak
+    kebayang, padahal kamu sudah berusaha sejauh ini. Kecewa? Mau marah? Kesal?
+    Itu gapapa kok. Lampiasin aja, asal jangan nyakitin diri sendiri.
+    Kalau sekarang usahanya lagi gagal, coba lagi ya.
+  </p>
+
+  <p>
+    Masih ingat peribahasa “banyak jalan menuju Roma”, kan?
+    Pasti ada jalan lain yang jauh lebih baik dari apa yang kamu mau hari ini.
+    Not every day has to be perfect. Tidak semua hal harus selesai sekarang.
+    Kamu tetap layak bangga pada diri sendiri, meskipun hari ini kamu hanya bisa bertahan.
+  </p>
+
+  <p>
+    Jangan terlalu keras sama diri sendiri. Kamu engga harus selalu cepat.
+    Kamu engga harus selalu kuat. You are allowed to feel tired.
+    Yang penting, jangan berhenti percaya kalau kamu bisa melewati masa ini.
+    Pelan-pelan juga tetap maju. One small step still means progress.
+  </p>
+
+  <p>
+    Kalau sekarang kamu merasa tertinggal, atau merasa usahamu sudah sebesar ini
+    tapi tetap gagal, ingat ya, setiap orang punya waktunya masing-masing.
+    You are not losing. You are growing.
+    Mungkin prosesmu belum kelihatan, tapi setiap usaha kecil tetap membentuk kamu
+    jadi lebih kuat.
+  </p>
+
+  <p>
+    Menurut aku, mama kamu pasti bangga banget punya kamu.
+    Mungkin kamu merasa, “apa sih, aku belum jadi apa-apa juga.”
+    But trust me, you have come so far.
+    Kamu tetap berusaha terlihat baik-baik saja, tetap mikirin orang lain,
+    dan masih terus mencoba jadi versi terbaik dari diri kamu.
+  </p>
+
+  <p>
+    Jadi, semangat ya. Aku tahu, ngomong atau ngetik itu lebih mudah daripada
+    benar-benar ngejalaninnya. I know what you feel.
+    Lanjutkan pelan-pelan. Kerjakan yang bisa kamu kerjakan hari ini.
+    Istirahat kalau memang perlu. Setelah itu, bangun lagi.
+  </p>
+
+  <p>
+    Aku percaya kamu bisa ngejalanin semuanya.
+    Mungkin sekarang kamu merasa dunia engga berpihak sama kamu,
+    tapi nanti pasti ada jawabannya.
+    One day, you might say, “oh, ternyata di sini lebih baik.”
+    Ngerti kan maksud aku?
+  </p>
+</div>
+
+      <button class="read-btn" id="readFirstBtn" type="button">
+        Sudah Baca
+      </button>
+    </div>
+  </div>
+
+  <div class="modal" id="letter2">
+    <div class="modal-box letter-paper">
+      <button class="close" type="button">×</button>
+
+      <div class="stamp">⭐</div>
+
+      <h3>Secret Boost</h3>
+
+      <div class="letter-content smooth-scroll">
+  <p>Ini satu lagi buat kamu.</p>
+
+  <p>
+    Semoga ke depannya hari-harimu selalu baik, dan semoga hal yang kamu inginkan
+    bisa datang di waktu yang paling tepat. Jangan lupa juga sama Yang di Atas ya.
+    Kalau capek, curhat sama Yang di Atas. Siapa tahu langsung di-acc, wkwk.
+  </p>
+
+  <p>
+    Tapi serius, sesibuk apa pun kamu nanti, kalau masih ada waktu buat sholat,
+    sholat ya. Aku juga bukan orang yang paling ahli soal ini,
+    but there is nothing wrong with reminding each other.
+    Kadang kalau sudah terlalu jauh, kita jadi bingung arahnya ke mana.
+    Jadi, coba ngadunya sama Yang di Atas. Lebih manjur, hahaha.
+  </p>
+
+  <p>
+    Jangan nyerah pokoknya ya. Apa pun yang terjadi dalam hidup,
+    pasti ada hikmahnya. Selagi masih ada waktu, coba bilang ke diri sendiri:
+    “Aku hebat. Aku bisa diandalkan. Ujian sekarang pasti bisa aku lewati.”
+    Hug for you.
+  </p>
+
+  <p>
+    Tetap baik sama diri sendiri saat pikiran sedang penuh.
+    Kalau kamu terus nyalahin diri sendiri, gimana kamu mau bangkit?
+    Be gentle with yourself. Kamu juga butuh didukung oleh diri kamu sendiri.
+  </p>
+
+  <p>
+    Kamu engga perlu membuktikan semuanya dalam satu hari.
+    Engga usah terlalu dengerin kata orang. Kamu yang ngejalaninnya.
+    Kamu yang paling tahu baik dan buruknya jalan kamu sendiri.
+    Orang mau bilang apa, terserah. Fokus aja sama jalan di depan.
+  </p>
+
+  <p>
+    Walaupun jalannya nanti banyak cabang, tetap jalanin pelan-pelan.
+    Saat kamu sudah berhasil ngelewatin semuanya, mereka pasti diem sendiri.
+    Just keep going. Your process is yours.
+  </p>
+
+  <p>
+    Aku harap kamu tetap percaya sama prosesmu.
+    Jangan biarkan satu hari buruk membuat kamu lupa kalau masih ada banyak hari baik
+    yang menunggu. Jadi, rawat diri kamu juga.
+    Jangan cuma memaksa diri buat terlihat fine-fine aja.
+  </p>
+
+  <p>
+    Terima kasih karena sudah bertahan sampai hari ini.
+    Semoga kamu selalu ingat, ada orang yang selalu dukung hal yang kamu lakuin.
+    Nanti bikin orang rumah bangga ya sama kamu.
+    Always have a nice day, ya kamu.
+  </p>
+
+  <p>
+    Kalau ini kepanjangan dan kesannya alay banget, sorry ya, sorry banget hehe.
+    Tapi yang jelas, aku cuma mau kamu semangat selalu.
+    Itu aja kalau kamu malas baca panjang-panjang.
+  </p>
+</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
